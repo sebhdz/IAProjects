@@ -1,0 +1,13 @@
+# Basura de Mac
+.DS_Store
+
+# Basura de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales (si usas venv o env)
+venv/
+env/
+.env
+
